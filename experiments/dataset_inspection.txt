@@ -1,0 +1,352 @@
+============================================================
+VIFACTCHECK DATASET INSPECTION
+============================================================
+
+[DATASET SUMMARY]
+DatasetDict({
+    train: Dataset({
+        features: ['Unnamed: 0', 'index', 'Statement', 'Context', 'annotation_id', 'Topic', 'Author', 'Url', 'labels', 'Evidence'],
+        num_rows: 5062
+    })
+    test: Dataset({
+        features: ['Unnamed: 0', 'index', 'Statement', 'Context', 'annotation_id', 'Topic', 'Author', 'Url', 'labels', 'Evidence'],
+        num_rows: 1447
+    })
+    dev: Dataset({
+        features: ['Unnamed: 0', 'index', 'Statement', 'Context', 'annotation_id', 'Topic', 'Author', 'Url', 'labels', 'Evidence'],
+        num_rows: 723
+    })
+})
+
+Total samples: 7232
+
+============================================================
+SPLIT: TRAIN
+============================================================
+
+[GENERAL INFORMATION]
+Rows: 5062
+Columns: 10
+
+[COLUMN NAMES]
+- Unnamed: 0
+- index
+- Statement
+- Context
+- annotation_id
+- Topic
+- Author
+- Url
+- labels
+- Evidence
+
+[DATA TYPES]
+Unnamed: 0       int64
+index            int64
+Statement          str
+Context            str
+annotation_id    int64
+Topic              str
+Author             str
+Url                str
+labels           int64
+Evidence           str
+dtype: object
+
+[FEATURES]
+{'Unnamed: 0': Value('int64'), 'index': Value('int64'), 'Statement': Value('string'), 'Context': Value('string'), 'annotation_id': Value('int64'), 'Topic': Value('string'), 'Author': Value('string'), 'Url': Value('string'), 'labels': Value('int64'), 'Evidence': Value('string')}
+
+[MISSING VALUES]
+Unnamed: 0       0
+index            0
+Statement        0
+Context          0
+annotation_id    0
+Topic            0
+Author           0
+Url              0
+labels           0
+Evidence         0
+dtype: int64
+
+[EMPTY TEXT VALUES]
+Statement: 0
+Context: 0
+Topic: 0
+Author: 0
+Url: 0
+Evidence: 0
+
+[DUPLICATE ROWS]
+0
+
+[MEMORY USAGE]
+23.42 MB
+
+[LABEL DISTRIBUTION]
+labels
+0    1751
+1    1658
+2    1653
+Name: count, dtype: int64
+
+Percentage:
+labels
+0    34.59
+1    32.75
+2    32.66
+Name: proportion, dtype: float64
+
+[FIRST SAMPLE]
+
+Unnamed: 0:
+0
+
+index:
+3049
+
+Statement:
+Phó Thủ tướng Trần Hồng Hà thay mặt Chính phủ, Thủ tướng Chính phủ chúc mừng Đài Truyền hình Việt Nam, Đài truyền hình các tỉnh, thành phố trên cả nước, các đơn vị sản xuất truyền hình và TP. Hải Phòng sau 2 năm gián đoạn do đại dịch COVID-19  đã tổ chức rất thành công sự kiện quan trọng này.
+
+Context:
+(Chinhphu.vn) - Đây là mong muốn, gửi gắm của Phó Thủ tướng Trần Hồng Hà đến những người làm truyền hình tại lễ bế mạc Liên hoan Truyền hình toàn quốc lần thứ 41, tối 18/3, tại TP. Hải Phòng. Phó Thủ tướng Trần Hồng Hà: Các tác phẩm truyền hình đã vun đắp, làm giàu cho nền văn hóa Việt Nam tiên tiến, đậm đà bản sắc dân tộc, góp phần tạo dựng môi trường văn hóa lành mạnh và xây dựng con người Việt Nam nhân cách, trách nhiệm, hội nhập - Ảnh: VGP/Minh Khôi Tham dự lễ bế mạc còn có Bí thư Trung ương Đảng, Trưởng Ban Tuyên giáo Trung ương Nguyễn Trọng Nghĩa, lãnh đạo các bộ, ngành Trung ương, địa phương, đại diện các đài truyền hình, đơn vị sản xuất chương trình truyền hình, cùng đông đảo cán bộ, phóng viên, biên tập viên, nghệ sĩ, diễn viên hoạt động trong lĩnh vực truyền hình… Thay mặt Chính phủ, Thủ tướng Chính phủ, Phó Thủ tướng Trần Hồng Hà chúc mừng Đài Truyền hình Việt Nam, Đài truyền hình các tỉnh, thành phố trên cả nước, các đơn vị sản xuất truyền hình và TP. Hải Phòng đã tổ chức r
+
+annotation_id:
+18933775
+
+Topic:
+Chính trị
+
+Author:
+Chính Phủ
+
+Url:
+https://baochinhphu.vn/lan-toa-nhung-gia-tri-van-hoa-tot-dep-chan-thien-my-cua-dan-toc-102230318225051612.htm
+
+labels:
+0
+
+Evidence:
+Thay mặt Chính phủ, Thủ tướng Chính phủ, Phó Thủ tướng Trần Hồng Hà chúc mừng Đài Truyền hình Việt Nam, Đài truyền hình các tỉnh, thành phố trên cả nước, các đơn vị sản xuất truyền hình và TP. Hải Phòng đã tổ chức rất thành công sự kiện quan trọng này sau 2 năm gián đoạn do đại dịch COVID-19.
+
+============================================================
+SPLIT: TEST
+============================================================
+
+[GENERAL INFORMATION]
+Rows: 1447
+Columns: 10
+
+[COLUMN NAMES]
+- Unnamed: 0
+- index
+- Statement
+- Context
+- annotation_id
+- Topic
+- Author
+- Url
+- labels
+- Evidence
+
+[DATA TYPES]
+Unnamed: 0       int64
+index            int64
+Statement          str
+Context            str
+annotation_id    int64
+Topic              str
+Author             str
+Url                str
+labels           int64
+Evidence           str
+dtype: object
+
+[FEATURES]
+{'Unnamed: 0': Value('int64'), 'index': Value('int64'), 'Statement': Value('string'), 'Context': Value('string'), 'annotation_id': Value('int64'), 'Topic': Value('string'), 'Author': Value('string'), 'Url': Value('string'), 'labels': Value('int64'), 'Evidence': Value('string')}
+
+[MISSING VALUES]
+Unnamed: 0       0
+index            0
+Statement        0
+Context          0
+annotation_id    0
+Topic            0
+Author           0
+Url              0
+labels           0
+Evidence         0
+dtype: int64
+
+[EMPTY TEXT VALUES]
+Statement: 0
+Context: 0
+Topic: 0
+Author: 0
+Url: 0
+Evidence: 0
+
+[DUPLICATE ROWS]
+0
+
+[MEMORY USAGE]
+6.67 MB
+
+[LABEL DISTRIBUTION]
+labels
+0    508
+2    471
+1    468
+Name: count, dtype: int64
+
+Percentage:
+labels
+0    35.11
+2    32.55
+1    32.34
+Name: proportion, dtype: float64
+
+[FIRST SAMPLE]
+
+Unnamed: 0:
+0
+
+index:
+1383
+
+Statement:
+Bộ xương bản sao được đưa đến Lodon bằng cách nghép thành con hoàn chỉnh rồi vận chuyển đến.
+
+Context:
+Bản sao bộ xương hóa thạch của một trong những loài khủng long lớn nhất từng sải bước trên Trái Đất chuẩn bị chính thức được trưng bày tại Bảo tàng Lịch sử tự nhiên ở thủ đô London của Anh. Đây là lần đầu tiên bản sao hóa thạch bộ xương khủng long này được triển lãm ở châu Âu kể từ khi bản gốc được phát hiện ở Patagonia, một vùng hoang dã nằm ở phía Nam thành phố Neuquen, Argentina. Cách đây nhiều năm, các nhà khoa học ở Argentina đã phát hiện một trong những loài khủng long lớn nhất từng tồn tại trên Trái Đất là Patagotitan mayorum. Loài này thuộc họ titanosaur, một họ khủng long ăn cỏ có đầu nhỏ và thân hình to lớn, sống cách đây khoảng 95 - 100 triệu năm. Patagotitan mayorum nặng tới 69 tấn, dài 37m và cao gần 6m, tương đương với kích thước của 12 con voi châu Phi trưởng thành. Theo các nhà nghiên cứu, với chiếc cổ vươn lên trên, Patagotitan mayorum đủ cao để thò đầu vào một tòa nhà năm tầng. Với việc trưng bày bản sao bộ xương hóa thạch của Patagotitan mayorum, Bảo tàng Lịch sử tự 
+
+annotation_id:
+19050703
+
+Topic:
+THẾ GIỚI
+
+Author:
+Tin Tức
+
+Url:
+https://baotintuc.vn/the-gioi/trung-bay-ban-sao-bo-xuong-hoa-thach-cua-loai-khung-long-khong-lo-tai-london-20230330152500757.htm
+
+labels:
+1
+
+Evidence:
+đại diện Bảo tàng Lịch sử tự nhiên London cho biết bộ xương bản sao đã được đưa đến London trong 32 thùng riêng biệt, nghĩa là "mỗi mảnh phải được ghép lại với nhau như một trò chơi ghép hình khổng lồ".
+
+============================================================
+SPLIT: DEV
+============================================================
+
+[GENERAL INFORMATION]
+Rows: 723
+Columns: 10
+
+[COLUMN NAMES]
+- Unnamed: 0
+- index
+- Statement
+- Context
+- annotation_id
+- Topic
+- Author
+- Url
+- labels
+- Evidence
+
+[DATA TYPES]
+Unnamed: 0       int64
+index            int64
+Statement          str
+Context            str
+annotation_id    int64
+Topic              str
+Author             str
+Url                str
+labels           int64
+Evidence           str
+dtype: object
+
+[FEATURES]
+{'Unnamed: 0': Value('int64'), 'index': Value('int64'), 'Statement': Value('string'), 'Context': Value('string'), 'annotation_id': Value('int64'), 'Topic': Value('string'), 'Author': Value('string'), 'Url': Value('string'), 'labels': Value('int64'), 'Evidence': Value('string')}
+
+[MISSING VALUES]
+Unnamed: 0       0
+index            0
+Statement        0
+Context          0
+annotation_id    0
+Topic            0
+Author           0
+Url              0
+labels           0
+Evidence         0
+dtype: int64
+
+[EMPTY TEXT VALUES]
+Statement: 0
+Context: 0
+Topic: 0
+Author: 0
+Url: 0
+Evidence: 0
+
+[DUPLICATE ROWS]
+0
+
+[MEMORY USAGE]
+3.25 MB
+
+[LABEL DISTRIBUTION]
+labels
+0    256
+1    244
+2    223
+Name: count, dtype: int64
+
+Percentage:
+labels
+0    35.41
+1    33.75
+2    30.84
+Name: proportion, dtype: float64
+
+[FIRST SAMPLE]
+
+Unnamed: 0:
+0
+
+index:
+6040
+
+Statement:
+Vào tháng 4.1930 TL Nhà vua Na Uy Harald V, Vua hề Charlie Chaplin (vua hề Sác lô) và vợ từng trải qua kỳ nghỉ trăng mật tại khách sạn Saigon Morin tại phòng Charlie Chaplin Suite.
+
+Context:
+Saigon Morin, khách sạn 4 sao hàng đầu tại Huế, kỷ niệm 122 năm ra đời tối 26.3, là một trong những khách sạn lâu đời nhất Việt Nam với "bảng vàng" danh sách các yếu nhân và nguyên thủ quốc gia từng lưu trú. Khách sạn có 4 mặt tiền thuộc các giao lộ Lê Lợi - Hùng Vương, Hoàng Hoa Thám - Trương Định (TP.Huế, Thừa Thiên-Huế) bên cạnh cầu Trường Tiền với "view" sông Hương thơ mộng, Phó chủ tịch thường trực UBND tỉnh Thừa Thiên-Huế, ông Nguyễn Thanh Bình (phải), trao cờ đơn vị dẫn đầu thi đua có nhiều đóng góp cho du lịch của tỉnh cho ông Trần Văn Lâm, Tổng giám đốc Saigon Morin, tại lễ kỷ niệm 122 năm HƯƠNG GIANG Khách sạn ra đời vào năm 1901 khi ông Henri Bogaert, chủ nhà máy gạch ngói Long Thọ, cho khởi công xây dựng và lấy tên là "Grand Hotel de Hue". Ngoài việc phục vụ du khách, Saigon Morin còn đảm nhiệm vai trò "nhà khách" của Chính phủ Nam triều và Chính phủ bảo hộ, cơ quan Trung kỳ. Khách sạn nhanh chóng trở thành trung tâm thương mại, văn hóa và du lịch của kinh đô Huế thời nhà N
+
+annotation_id:
+18220511
+
+Topic:
+Du lịch
+
+Author:
+Thanh Niên
+
+Url:
+https://thanhnien.vn/khach-san-lau-doi-nhat-co-do-hue-tron-122-tuoi-185230327161030989.htm
+
+labels:
+1
+
+Evidence:
+Vua hề Charlie Chaplin (vua hề Sác lô) và vợ từng trải qua kỳ nghỉ trăng mật tại khách sạn Saigon Morin vào tháng 4.1936 TL Nhà vua Na Uy Harald V. tại phòng Charlie Chaplin Suite
+
+============================================================
+INSPECTION COMPLETED
+============================================================

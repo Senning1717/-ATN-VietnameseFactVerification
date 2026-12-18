@@ -1,0 +1,16 @@
+﻿metric,value
+raw_samples,7232.0
+v1_samples,7231.0
+v2_samples,7231.0
+total_documents,1041.0
+total_chunks,6170.0
+chunk_size,150.0
+chunk_overlap,30.0
+total_validation_checks,89.0
+passed_checks,89.0
+failed_checks,0.0
+validation_pass_rate,100.0
+single_chunk_coverage_percent,39.34
+multi_chunk_coverage_percent,3.51
+document_match_percent,42.85
+non_exact_match_percent,57.15

@@ -1,0 +1,7 @@
+version,split,samples,unique_urls,label_0,label_1,label_2
+v1_original_split,train,5061,1035,1751,1658,1652
+v1_original_split,dev,723,496,256,244,223
+v1_original_split,test,1447,758,508,468,471
+v2_article_disjoint,train,5059,732,1763,1657,1639
+v2_article_disjoint,dev,720,112,254,234,232
+v2_article_disjoint,test,1452,197,498,479,475

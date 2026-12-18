@@ -1,0 +1,36 @@
+# Data processing
+numpy
+pandas
+pyarrow
+datasets
+
+# Natural Language Processing
+transformers
+sentence-transformers
+tokenizers
+sentencepiece
+accelerate
+
+# Machine Learning
+scikit-learn
+evaluate
+
+# Information Retrieval
+rank-bm25
+qdrant-client
+
+# Visualization
+matplotlib
+seaborn
+
+# Configuration and utilities
+tqdm
+python-dotenv
+pyyaml
+
+# Research environment
+jupyter
+ipykernel
+
+# Testing
+pytest

@@ -1,0 +1,11 @@
+metric,value
+total_documents,1041.0
+total_chunks,6170.0
+unique_sources,9.0
+mean_document_words,682.32
+mean_chunk_words,140.06
+mean_chunks_per_document,5.93
+min_chunks_per_document,1.0
+max_chunks_per_document,30.0
+chunk_size,150.0
+chunk_overlap,30.0

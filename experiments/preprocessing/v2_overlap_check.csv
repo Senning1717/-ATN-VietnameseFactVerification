@@ -1,0 +1,13 @@
+split_a,split_b,column,shared_values
+train,dev,Url,0
+train,dev,Context_key,0
+train,dev,Statement_key,0
+train,dev,Evidence_key,0
+train,test,Url,0
+train,test,Context_key,0
+train,test,Statement_key,0
+train,test,Evidence_key,0
+dev,test,Url,0
+dev,test,Context_key,0
+dev,test,Statement_key,0
+dev,test,Evidence_key,0

@@ -1,0 +1,17 @@
+﻿metric,value
+total_samples,7232.0
+train_samples,5062.0
+dev_samples,723.0
+test_samples,1447.0
+unique_labels,3.0
+unique_topics,53.0
+unique_authors,9.0
+unique_domains,9.0
+unique_urls,1041.0
+unique_contexts,1041.0
+unique_statements,7228.0
+unique_evidence,7143.0
+mean_statement_words,35.8
+mean_evidence_words,43.34
+mean_context_words,690.33
+nli_words_p95,135.0

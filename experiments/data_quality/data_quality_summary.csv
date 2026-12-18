@@ -1,0 +1,9 @@
+metric,value
+total_samples,7232
+unique_statements,7228
+unique_normalized_statements,7228
+unique_evidence,7143
+unique_contexts,1041
+unique_urls,1041
+conflicting_nli_pairs,0
+conflicting_samples,0

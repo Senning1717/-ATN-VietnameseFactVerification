@@ -1,0 +1,90 @@
+﻿check,status,details
+v1_original_split/train: Required columns,PASSED,
+v1_original_split/train: No missing values,PASSED,
+v1_original_split/train: Non-empty hypothesis,PASSED,
+v1_original_split/train: Non-empty premise,PASSED,
+v1_original_split/train: Valid labels,PASSED,
+v1_original_split/train: All labels present,PASSED,
+v1_original_split/train: Unique sample IDs,PASSED,
+v1_original_split/train: Correct split,PASSED,
+v1_original_split/train: Non-empty URL,PASSED,
+v1_original_split/dev: Required columns,PASSED,
+v1_original_split/dev: No missing values,PASSED,
+v1_original_split/dev: Non-empty hypothesis,PASSED,
+v1_original_split/dev: Non-empty premise,PASSED,
+v1_original_split/dev: Valid labels,PASSED,
+v1_original_split/dev: All labels present,PASSED,
+v1_original_split/dev: Unique sample IDs,PASSED,
+v1_original_split/dev: Correct split,PASSED,
+v1_original_split/dev: Non-empty URL,PASSED,
+v1_original_split/test: Required columns,PASSED,
+v1_original_split/test: No missing values,PASSED,
+v1_original_split/test: Non-empty hypothesis,PASSED,
+v1_original_split/test: Non-empty premise,PASSED,
+v1_original_split/test: Valid labels,PASSED,
+v1_original_split/test: All labels present,PASSED,
+v1_original_split/test: Unique sample IDs,PASSED,
+v1_original_split/test: Correct split,PASSED,
+v1_original_split/test: Non-empty URL,PASSED,
+v2_article_disjoint/train: Required columns,PASSED,
+v2_article_disjoint/train: No missing values,PASSED,
+v2_article_disjoint/train: Non-empty hypothesis,PASSED,
+v2_article_disjoint/train: Non-empty premise,PASSED,
+v2_article_disjoint/train: Valid labels,PASSED,
+v2_article_disjoint/train: All labels present,PASSED,
+v2_article_disjoint/train: Unique sample IDs,PASSED,
+v2_article_disjoint/train: Correct split,PASSED,
+v2_article_disjoint/train: Non-empty URL,PASSED,
+v2_article_disjoint/dev: Required columns,PASSED,
+v2_article_disjoint/dev: No missing values,PASSED,
+v2_article_disjoint/dev: Non-empty hypothesis,PASSED,
+v2_article_disjoint/dev: Non-empty premise,PASSED,
+v2_article_disjoint/dev: Valid labels,PASSED,
+v2_article_disjoint/dev: All labels present,PASSED,
+v2_article_disjoint/dev: Unique sample IDs,PASSED,
+v2_article_disjoint/dev: Correct split,PASSED,
+v2_article_disjoint/dev: Non-empty URL,PASSED,
+v2_article_disjoint/test: Required columns,PASSED,
+v2_article_disjoint/test: No missing values,PASSED,
+v2_article_disjoint/test: Non-empty hypothesis,PASSED,
+v2_article_disjoint/test: Non-empty premise,PASSED,
+v2_article_disjoint/test: Valid labels,PASSED,
+v2_article_disjoint/test: All labels present,PASSED,
+v2_article_disjoint/test: Unique sample IDs,PASSED,
+v2_article_disjoint/test: Correct split,PASSED,
+v2_article_disjoint/test: Non-empty URL,PASSED,
+v1_original_split: train-dev: No shared sample IDs,PASSED,Shared IDs: 0
+v1_original_split: train-dev: No shared NLI pairs,PASSED,Shared pairs: 0
+v1_original_split: train-test: No shared sample IDs,PASSED,Shared IDs: 0
+v1_original_split: train-test: No shared NLI pairs,PASSED,Shared pairs: 0
+v1_original_split: dev-test: No shared sample IDs,PASSED,Shared IDs: 0
+v1_original_split: dev-test: No shared NLI pairs,PASSED,Shared pairs: 0
+v2_article_disjoint: train-dev: No shared sample IDs,PASSED,Shared IDs: 0
+v2_article_disjoint: train-dev: No shared NLI pairs,PASSED,Shared pairs: 0
+v2_article_disjoint: train-dev: No shared URLs,PASSED,Shared URLs: 0
+v2_article_disjoint: train-test: No shared sample IDs,PASSED,Shared IDs: 0
+v2_article_disjoint: train-test: No shared NLI pairs,PASSED,Shared pairs: 0
+v2_article_disjoint: train-test: No shared URLs,PASSED,Shared URLs: 0
+v2_article_disjoint: dev-test: No shared sample IDs,PASSED,Shared IDs: 0
+v2_article_disjoint: dev-test: No shared NLI pairs,PASSED,Shared pairs: 0
+v2_article_disjoint: dev-test: No shared URLs,PASSED,Shared URLs: 0
+V1 and V2: Same number of samples,PASSED,"V1=7231, V2=7231"
+V1: Globally unique sample IDs,PASSED,
+V2: Globally unique sample IDs,PASSED,
+V1 and V2: Same sample IDs,PASSED,
+V1 and V2: Identical sample contents,PASSED,
+Corpus: Unique document IDs,PASSED,
+Corpus: Unique document URLs,PASSED,
+Corpus: Unique chunk IDs,PASSED,
+Corpus: No orphan chunks,PASSED,
+Corpus: Every document has chunks,PASSED,
+Corpus: No empty chunks,PASSED,
+Corpus: Valid chunk lengths,PASSED,
+Corpus: Correct word offsets,PASSED,
+Corpus: Correct document count,PASSED,
+Corpus: Correct chunk count,PASSED,
+Corpus: All NLI sources available,PASSED,
+Corpus: Full document coverage,PASSED,Failed documents: 0
+Coverage: All samples checked,PASSED,
+Coverage: No missing documents,PASSED,
+Coverage: No empty evidence,PASSED,

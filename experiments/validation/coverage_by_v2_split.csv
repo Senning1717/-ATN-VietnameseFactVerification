@@ -1,0 +1,4 @@
+﻿split,multi_chunk,non_exact_match,single_chunk
+dev,4.31,52.64,43.06
+test,3.51,60.12,36.36
+train,3.4,56.93,39.67

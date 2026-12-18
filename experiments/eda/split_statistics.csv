@@ -1,0 +1,4 @@
+split,samples,percentage
+train,5062,69.99
+dev,723,10.0
+test,1447,20.01

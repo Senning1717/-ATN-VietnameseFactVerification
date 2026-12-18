@@ -1,0 +1,7 @@
+split_a,split_b,key_type,shared_pairs
+train,dev,nli_input,0
+train,dev,nli_labeled_sample,0
+train,test,nli_input,1
+train,test,nli_labeled_sample,1
+dev,test,nli_input,0
+dev,test,nli_labeled_sample,0

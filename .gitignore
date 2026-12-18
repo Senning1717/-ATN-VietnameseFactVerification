@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset
+data/raw/*
+data/processed/*
+data/corpus/*
+
+# Model weights
+models/*
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+
+# Training checkpoints
+checkpoint-*/
+wandb/
+runs/
+
+# Frontend
+node_modules/
+dist/
+
+# Database
+*.db
+*.sqlite3
+
+# Testing
+.pytest_cache/
+
+# Temporary files
+*.log
